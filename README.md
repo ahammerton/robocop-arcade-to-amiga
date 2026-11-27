@@ -1,4 +1,4 @@
-# RoboCop arcade to Amiga
+# A conversion of the RoboCop Arcade game for the Amiga 1200
 
 **Legal notice.** This is an unofficial, non-commercial fan project. It is not
 affiliated with, authorised or endorsed by Data East, its successors, MGM,
