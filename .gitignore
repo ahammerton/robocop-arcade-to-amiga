@@ -1,0 +1,67 @@
+# The public repository holds only what's needed to build the WHDLoad files
+# from your own ROMs, and the legal notices. Everything is ignored unless it
+# is listed here. Never add ROMs or anything made from them (docs/LEGAL.md).
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/tools-requirements.txt
+
+!/docs/
+/docs/*
+!/docs/LEGAL.md
+
+!/roms/
+/roms/*
+!/roms/README.md
+
+!/mame/
+/mame/*
+!/mame/sfxcapture.lua
+
+# our own code, prebuilt (tools/release.py)
+!/release/
+/release/*
+!/release/README.md
+!/release/RoboCop.slave
+!/release/robocop.main
+!/release/patches.s28
+
+# the slave, the main program and the patches, as source
+!/src/
+/src/*
+!/src/slave.s
+!/src/whdload.s
+!/src/game.s
+!/src/input.s
+!/src/render.s
+!/src/sound.s
+!/src/patches.s
+!/src/prot.s
+!/src/reloc.txt
+
+# the installer
+!/tools/
+/tools/*
+!/tools/install.py
+!/tools/roms.py
+!/tools/romsets.json
+!/tools/planar.py
+!/tools/gfx.py
+!/tools/sfx.py
+!/tools/oki.py
+!/tools/dpcm.py
+!/tools/patch.py
+!/tools/m68k.py
+!/tools/reloc.py
+!/tools/package.py
+!/tools/icon.py
+!/tools/release.py
+
+# (even inside the folders above)
+*.zip
+*.7z
+*.bin
+*.rom
+__pycache__/

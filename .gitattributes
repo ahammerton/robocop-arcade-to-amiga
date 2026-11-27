@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.s text eol=lf
+*.asm text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+# Prebuilt files, kept byte for byte (tools/release.py --check compares them)
+release/RoboCop.slave binary
+release/robocop.main binary
+release/patches.s28 binary
