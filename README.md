@@ -5,17 +5,25 @@ affiliated with, authorised or endorsed by Data East, its successors, MGM,
 Orion Pictures or any other rights holder. The *RoboCop* arcade game (its
 program code, graphics, sound and music) is copyrighted, and *RoboCop* is a
 trademark of its owner; the name is used here only to say which game this
-project works with. **This repository contains none of the game:** no ROM
+project works with. 
+
+**This repository contains none of the game:** no ROM
 images, nothing extracted, decoded or converted from them, and no disassembly
 of the game's code. It holds only original code, tools and documentation
 written for this project, and the prebuilt files in `release/` are that same
-code assembled, with no byte from the ROMs in them. To use it you must supply
+code assembled, with no byte from the ROMs in them. 
+
+To use it you must supply
 your own copy of the arcade ROMs, legally obtained (for example, dumped from a
 circuit board you own). The ROMs are not provided, linked to or shared here,
-so please don't ask for them. The installer builds the Amiga game from your
+so please don't ask for them. 
+
+The installer builds the Amiga game from your
 ROMs on your own computer, and everything it makes (the graphics, sounds,
 music, patched program and WHDLoad drawer) comes from them: it is for your
-own use only and must not be shared or uploaded. Laws differ between
+own use only and must not be shared or uploaded. 
+
+Laws differ between
 countries, and nothing here is legal advice; whether you may use your ROMs
 this way where you live is your own responsibility. If you are a rights
 holder and have a concern, please open an issue and it will be dealt with
